@@ -20,7 +20,9 @@ export default function Contact() {
 
   return (
     <Box p={10}>
-      <Heading mb={6}>Contáctanos</Heading>
+      <Heading size="lg" mb={6} textAlign="center">Contáctanos</Heading>
+
+      <Text fontSize="lg" mb={8} textAlign="center">Si tienes alguna pregunta o deseas más información, no dudes en ponerte en contacto con nosotros.</Text>
 
       <SimpleGrid columns={[1, 2]} spacing={10}>
         {/* Información de la clínica */}
@@ -28,10 +30,10 @@ export default function Contact() {
           <Heading size="md" mb={4}>
             Clínica DermaPlus
           </Heading>
-          <Text>📍 Calle 123 #45-67</Text>
-          <Text>📞 300 123 4567</Text>
-          <Text>📧 contacto@dermaplus.com</Text>
-          <Text mt={2}>🕒 Lunes a Viernes: 8:00 am - 6:00 pm</Text>
+          <Text fontSize="lg">📍 Calle 123 #45-67</Text>
+          <Text fontSize="lg">📞 300 123 4567</Text>
+          <Text fontSize="lg">📧 contacto@dermaplus.com</Text>
+          <Text fontSize="lg" mt={2}>🕒 Lunes a Viernes: 8:00 am - 6:00 pm</Text>
         </Box>
 
         {/* Formulario */}
